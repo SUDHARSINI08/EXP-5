@@ -7,7 +7,6 @@
 ---
 
 ## AIM
-
 To study the Zener diode as a voltage regulator and to obtain its line regulation and load regulation characteristics.
 
 ## APPARATUS REQUIRED
@@ -60,16 +59,12 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 ## CIRCUIT DIAGRAM
 
 ### A. Line regulation
-
-<img width="600" height="363" alt="line" src="https://github.com/user-attachments/assets/b093a075-0676-407a-a3b6-ff8bd16e271b" />
-
+<img width="780" height="290" alt="image" src="https://github.com/user-attachments/assets/22c6d67b-3e12-4543-9689-224253be1daa" />
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
-
-<img width="600" height="363" alt="load" src="https://github.com/user-attachments/assets/7b1d0ee6-898a-46a4-85d1-ea1fcd5d3306" />
-
+<img width="786" height="302" alt="image" src="https://github.com/user-attachments/assets/1dc2b351-2ca8-4910-b9aa-7c846d5a3e9a" />
 
 **Figure 2:** Zener voltage regulator – load regulation
 
@@ -78,45 +73,38 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 Build the Zener regulator circuit in Proteus using the 1N4735A, the series resistor and the load. Vary the input voltage (line regulation) and the load resistance (load regulation), and paste screenshots showing the meter readings.
 
 ### A. Line regulation – simulation
-
-<img width="600" height="363" alt="Screenshot 2026-12-01 214538" src="https://github.com/user-attachments/assets/c069188d-9b95-4390-a95a-5aa5dc6f30cf" />
+<img width="785" height="496" alt="image" src="https://github.com/user-attachments/assets/df2b6054-7640-42ea-ae04-568ab91ed182" />
 
 **Figure 3:** Proteus simulation – line regulation
 
 ### B. Load regulation – simulation
-
-<img width="600" height="363" alt="Screenshot 2026-12-01 224633" src="https://github.com/user-attachments/assets/50f12716-3239-44fd-89d8-14cdd9b485c1" />
-
+<img width="786" height="511" alt="image" src="https://github.com/user-attachments/assets/070a0040-8ca3-440b-852e-df6ca5d46c6b" />
 
 **Figure 4:** Proteus simulation – load regulation
 
 ## TABULATION
 
-### A. Line regulation (RL = ___10k____ Ω, constant)
+### A. Line regulation (RL = _____100___ Ω, constant)
 
 | S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | 10 | 6.20 |
-| 2 | 12 | 6.21 |
-| 3 | 14 | 6.22 |
-| 4 | 16 | 6.23 |
-| 5 | 18 | 6.24 |
-| 6 | 20 | 6.24 |
-| 7 | 22 | 6.24 |
-| 8 | 24 | 6.25 |
+| 1 | 12.0 | 5.14 |
+| 2 | 13.0 | 5.16 |
+| 3 | 14.0 | 5.17 |
+| 4 | 15.0 | 5.17 |
+| 5 | 16.0 | 5.18 |
+| 6 | 17.0 | 5.19 |
 
-### B. Load regulation (Vin = ___12_____ V, constant; VNL = ___6.21____ V)
+### B. Load regulation (Vin = __15______ V, constant; VNL = _____5.2___ V)
 
 | S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | 10,000 | 6.21 |
-| 2 | 8,000 | 6.21 |
-| 3 | 6,000 | 6.21 |
-| 4 | 5,000 | 6.21 |
-| 5 | 4,000 | 6.21 |
-| 6 | 3,000 | 6.20 |
-| 7 | 2,000 | 6.20 |
-| 8 | 1,000 | 6.00 |
+| 1 | 100Ω | 5.19 |
+| 2 | 200Ω | 5.20 |
+| 3 | 300Ω | 5.20 |
+| 4 | 400Ω | 5.20 |
+| 5 | 500Ω | 5.20 |
+| 6 | 600Ω | 5.21 |
 
 ## FORMULAE
 
@@ -129,19 +117,16 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 ## MODEL GRAPH
 
 ### A. Line regulation (Vin vs Vo)
-
-<img width="600" height="363" alt="g" src="https://github.com/user-attachments/assets/4ec1343d-71d3-498d-b724-b937cee3659b" />
-
+<img width="787" height="332" alt="image" src="https://github.com/user-attachments/assets/735b3ff7-b687-4e0a-88e9-78db8df53402" />
 
 **Figure 5:** Line regulation characteristics
 
 ### B. Load regulation (RL vs Vo)
-
-<img width="600" height="363" alt="m" src="https://github.com/user-attachments/assets/dcd79717-03d5-44ee-93a0-d873d6b3e200" />
-
+<img width="783" height="323" alt="image" src="https://github.com/user-attachments/assets/b78b58f1-1ba3-4a24-abcb-1a003e7db95c" />
 
 **Figure 6:** Load regulation characteristics
 
 ## RESULT
 
 Thus, the Zener diode was used as a voltage regulator, and its line regulation and load regulation characteristics were obtained.
+
